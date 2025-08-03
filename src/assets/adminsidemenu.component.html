@@ -1,0 +1,76 @@
+<div class="sidebar">
+  <div class="profile">
+    <img src="assets/dashlogo.svg" class="logo" alt="Logo" />
+    <h3>Admin</h3>
+    <p>admingmail.com</p>
+  </div>
+
+  <ul class="menu">
+    <li
+      routerLink="/admin"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <img class="icon" src="assets/dashboard.svg" /> Dashboard
+    </li>
+    <li
+      routerLink="/admin/contracts"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <img class="icon" src="assets/contracts.svg" /> Contracts
+    </li>
+    <li
+      routerLink="/admin/insuranceCompanies"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <img class="icon" src="assets/insuranceCompanies.svg" />Insurance Company
+    </li>
+    <li
+      routerLink="/admin/users"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <b></b><b></b>
+      <img class="icon" src="assets/users.svg" /> Users
+    </li>
+    <li
+      routerLink="/admin/claim"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <img class="icon" src="assets/Claim.svg" /> Claims
+    </li>
+    <li
+      routerLink="/admin/payment"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <img class="icon" src="assets/payments.svg" /> Payments
+    </li>
+    <li
+      routerLink="/admin/Reclamation"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <img class="icon" src="assets/Re.svg" /> Client Reclamation
+    </li>
+    <li routerLink="/admin/profile" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      <img  class="icon" src="assets/profil.svg"/>My profile
+    </li>
+    <li
+      (click)="logout()"
+    routerLink="/"
+    routerLinkActive="active"
+    [routerLinkActiveOptions]="{ exact: true }"
+    >
+    <img class="icon" src="assets/logout.svg" /> LogOut
+    </li>
+
+  </ul>
+
+  <div class="footer">
+    <img src="assets/logo.svg" class="footer-logo" alt="Footer Logo" />
+  </div>
+</div>

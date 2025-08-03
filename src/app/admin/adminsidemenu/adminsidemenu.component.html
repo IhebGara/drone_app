@@ -1,0 +1,32 @@
+<div class="sidebar">
+  <div class="profile">
+    <img src="assets/logo.svg" class="logo" alt="Logo" />
+    <h3>Admin</h3>
+    <p>admingmail.com</p>
+  </div>
+
+  <ul class="menu">
+    <li
+      routerLink="/admin"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <img class="icon" src="assets/dashboard.svg" /> Dashboard
+    </li>
+
+
+    <li
+      (click)="logout()"
+      routerLink="/"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <img class="icon" src="assets/logout.svg" /> LogOut
+    </li>
+
+  </ul>
+
+  <div class="footer">
+    <img src="assets/logo.svg" class="footer-logo" alt="Footer Logo" />
+  </div>
+</div>

@@ -1,0 +1,58 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: 'Numans', sans-serif;
+
+  /* background image settings */
+  background-image: url('/assets/planenight.jpg'); /* <-- replace with your image path */
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed; /* optional: fix background during scroll */
+}
+
+
+.container {
+  height: 100vh;
+  align-content: center;
+}
+
+.card.login-card {
+  height: 370px;
+  margin-top: auto;
+  margin-bottom: auto;
+  width: 400px;
+  background-color: #2c2c2c;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+  color: white;
+}
+
+.social_icon span {
+  font-size: 40px;
+  margin-left: 10px;
+  color: #ffc312;
+  cursor: pointer;
+}
+
+.social_icon span:hover {
+  color: white;
+}
+
+.input-group-text {
+  background-color: #ffc312;
+  color: black;
+}
+
+.login_btn {
+  color: black;
+  background-color: #ffc312;
+  width: 100px;
+}
+
+.login_btn:hover {
+  background-color: white;
+  color: #ffc312;
+}

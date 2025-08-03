@@ -1,0 +1,44 @@
+  <div class="title-page">Flight Dashboard</div>
+
+  <!-- Top Stats -->
+  <div class="stats-container">
+    <div class="div-stat">
+      <div class="text-3">Total Flights Today</div>
+      <div class="text-3">{{ totalFlights }}</div>
+    </div>
+
+    <div class="div-stat">
+      <div class="text-3">Distance Traveled (km)</div>
+      <div class="text-3">{{ kilometersTraveled }}</div>
+    </div>
+
+    <div class="div-stat">
+      <div class="text-3">Average Speed (knots)</div>
+      <div class="text-3">{{ averageSpeed }}</div>
+    </div>
+
+    <div class="div-stat">
+      <div class="text-3">Flight Time</div>
+      <div class="text-3">{{ flightDuration }} hrs</div>
+    </div>
+  </div>
+
+  <!-- Chart Grid -->
+  <div class="chart-grid">
+    <!-- Your canvas elements here -->
+    <canvas id="altitudeChart"></canvas>
+    <canvas id="speedChart"></canvas>
+    <canvas id="cameraUpChart"></canvas>
+    <canvas id="cameraDownChart"></canvas>
+    <canvas id="motorTempLeftChart"></canvas>
+    <canvas id="motorTempRightChart"></canvas>
+    <canvas id="processorTempChart"></canvas>
+    <canvas id="rotationLeftChart"></canvas>
+    <canvas id="rotationRightChart"></canvas>
+    <canvas id="batteryChart"></canvas>
+    <canvas id="altLongChart"></canvas>
+    <canvas id="altZenithChart"></canvas>
+    <canvas id="gpsLatChart"></canvas>
+    <canvas id="gpsLongChart"></canvas>
+  </div>
+
